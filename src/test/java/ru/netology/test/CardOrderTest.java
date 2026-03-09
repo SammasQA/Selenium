@@ -121,8 +121,6 @@ public class CardOrderTest {
         // Проверяем, что чекбокс подсвечен
         assertTrue(driver.findElement(By.cssSelector("[data-test-id='agreement'].input_invalid")).isDisplayed());
 
-
-        // Раскомментируйте и исправьте селектор, если текст ошибки отображается.
          String actualError = driver.findElement(By.cssSelector("[data-test-id='agreement'] .checkbox__text")).getText();
          assertEquals("Я соглашаюсь с условиями обработки и использования моих персональных данных и разрешаю сделать запрос в бюро кредитных историй", actualError);
     }
