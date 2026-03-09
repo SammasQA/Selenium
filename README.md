@@ -1,0 +1,1 @@
+[![CI](https://github.com/SammasQA/postman-echo-test/actions/workflows/ci.yml/badge.svg)](https://github.com/SammasQA/Selenium/actions/workflows/CI.yml)
